@@ -1,30 +1,30 @@
 {
-  "title": "Your Project Title",
-  "student": "Your Name",
-  "lead_contribution": "",
-  "teammates": [],
-  "university": "Your University",
+  "title": "Group Test Project ",
+  "student": "Walid Nouicer",
+  "lead_contribution": "software and dsign",
+  "teammates": [{"name": "Amardeep Kumar", "contribution": "hardware and docs"}],
+  "university": "University of Oulu",
   "programme": "Master's Programme",
-  "country": "Country",
+  "country": "Finland",
   "year": 2026,
-  "supervisor": "Supervisor Name",
-  "summary": "A short description of the project.",
+  "supervisor": "Dinesh Sah",
+  "summary": "This is a summary of the project.",
   "topics": [
     "IoT",
     "Embedded Systems"
   ],
   "hardware": [
-    "Device or platform"
+    "Raspberry Pi Pico W"
   ],
   "software": [
-    "Language or framework"
+    "C/C++"
   ],
-  "repository": "",
+  "repository": "https://github.com/Walid-N-bit/test-group-repo",
   "demo": "",
-  "video": "",
+  "video": "https://www.youtube.com/watch?v=Aq5WXmQQooo",
   "thesis": "",
-  "status": "in-progress",
-  "bio": "",
+  "status": "Finished",
+  "bio": "group project bio",
   "resume": "",
-  "hero_image": ""
+  "hero_image": "images/raspberry-pi-5-4.jpg"
 }

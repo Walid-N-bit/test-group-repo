@@ -1,22 +1,29 @@
 <!-- iotcircle:readme-overview:start -->
-# Your Project Title
+# Group Test Project
 
-> A short description of the project\.
+> This is a summary of the project\.
+
+![Project hero image](<images/raspberry-pi-5-4.jpg>)
 
 ## Project at a Glance
 
 | Item | Details |
 |---|---|
-| Student | Your Name |
-| University | Your University |
+| Student | Walid Nouicer |
+| University | University of Oulu |
 | Programme | Master's Programme |
-| Country | Country |
+| Country | Finland |
 | Year | 2026 |
-| Supervisor | Supervisor Name |
+| Supervisor | Dinesh Sah |
 | Topics | IoT, Embedded Systems |
-| Hardware | Device or platform |
-| Software | Language or framework |
-| Status | in\-progress |
+| Hardware | Raspberry Pi Pico W |
+| Software | C/C\+\+ |
+| Status | Finished |
+
+## Team contributions
+
+- **Walid Nouicer** — software and dsign
+- **Amardeep Kumar** — hardware and docs
 <!-- iotcircle:readme-overview:end -->
 
 ## What did I build?
@@ -37,9 +44,9 @@ Add a system architecture figure and explain the data flow.
 
 <!-- iotcircle:readme-links:start -->
 ## See it in action
-- **Repository:** Not provided
+- **Repository:** [Repository](<https://github.com/Walid-N-bit/test-group-repo>)
 - **Demo:** Not provided
-- **Video:** Not provided
+- **Video:** [Video](<https://www.youtube.com/watch?v=Aq5WXmQQooo>)
 - **Thesis / report:** Not provided
 - **Resume / CV:** Not provided
 <!-- iotcircle:readme-links:end -->
