@@ -1,0 +1,30 @@
+{
+  "title": "Your Project Title",
+  "student": "Your Name",
+  "lead_contribution": "",
+  "teammates": [],
+  "university": "Your University",
+  "programme": "Master's Programme",
+  "country": "Country",
+  "year": 2026,
+  "supervisor": "Supervisor Name",
+  "summary": "A short description of the project.",
+  "topics": [
+    "IoT",
+    "Embedded Systems"
+  ],
+  "hardware": [
+    "Device or platform"
+  ],
+  "software": [
+    "Language or framework"
+  ],
+  "repository": "",
+  "demo": "",
+  "video": "",
+  "thesis": "",
+  "status": "in-progress",
+  "bio": "",
+  "resume": "",
+  "hero_image": ""
+}
